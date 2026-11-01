@@ -30,6 +30,7 @@ write('contact/index.html',contactPage());
 for (const game of games) write(`games/${game.slug}/index.html`,gamePage(game));
 for (const key of ['privacy','terms','legal']) write(`${key}/index.html`,legalPage(key));
 write('404.html',layout({title:'This page is still a daydream',description:'Page not found. Head back to explore Magikstudio and its games.',route:'/404.html',noindex:true,body:'<section class="page-hero shell"><div class="eyebrow">ERROR 404</div><h1>Oops. This level<br><span class="purple">doesn’t exist.</span></h1><p class="page-lede">The path ends here. Let’s head back to the playground.</p><a class="btn btn-primary" href="/">Back to home</a></section>'}));
+write('app-ads.txt', fs.readFileSync(path.join(root,'public/app-ads.txt'),'utf8'));
 write('favicon.svg','<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40"><rect width="40" height="40" rx="11" fill="#7045d6"/><path d="M8 29V11h5l7 9 7-9h5v18h-6V20l-6 8-6-8v9z" fill="#fff"/></svg>');
 write('_headers',`/*
   X-Content-Type-Options: nosniff
