@@ -22,7 +22,8 @@ npm run check
 ```
 
 Builds the site and checks page structure, links, assets, metadata, accessibility
-attributes, legal draft status, and App Store links.
+attributes, legal draft status, and App Store links, then runs motion-preference
+and page-visibility behavior tests.
 
 ## Project structure
 
@@ -30,6 +31,7 @@ attributes, legal draft status, and App Store links.
 - `src/magikstudio/site.mjs`: page templates and shared components.
 - `src/magikstudio/styles.css`: shared layouts.
 - `src/magikstudio/casual.css`: casual theme and playful animations.
+- `src/magikstudio/studio.css`: layered studio scenes, responsive art direction and motion.
 - `src/magikstudio/app.js`: navigation, motion controls, stars, and email copying.
 - `src/magikstudio/legal.mjs`: privacy policy, terms, and legal notice.
 - `public/assets/`: local fonts and studio illustrations.
@@ -39,10 +41,10 @@ attributes, legal draft status, and App Store links.
 
 ## Games and legal information
 
-The first game is a placeholder requested by the studio. Its name, screenshots,
-and release details are not yet announced. Add an official HTTPS `apps.apple.com`
-URL in `config.mjs` to enable the App Store link. Current artwork is studio concept
-art, not gameplay imagery.
+Sand Mandala occupies the existing `/games/prochain-jeu/` route. Its artwork
+is separate from the studio mascots and is not a gameplay screenshot. Add a
+verified HTTPS `apps.apple.com` URL in `config.mjs` to enable the store link.
+The existing development status is retained until release details are confirmed.
 
 Privacy, terms, and legal notice remain working drafts marked `noindex`.
 Complete the legal entity, address, jurisdiction, hosting, retention periods,
@@ -63,4 +65,8 @@ Do not enable a second deployment pipeline in Cloudflare.
 
 Fonts: Bricolage Grotesque and Plus Jakarta Sans, served locally.
 Studio concept illustrations were created with an image-generation tool;
-see `docs/design/IMAGE-PROMPT.md` for prompts and asset details.
+see `docs/design/IMAGE-PROMPT.md` for earlier assets and
+`docs/design/layer-manifest.json` for the new imagegen prompts and file mapping.
+Transparent originals live in `docs/design/layer-masters/`; optimized WebP
+layers live in `public/assets/magikstudio/layers/`. Scenes use CSS for simple
+shapes, backgrounds and shadows; all text and controls remain HTML.

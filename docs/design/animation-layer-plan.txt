@@ -1,0 +1,136 @@
+MAGIKSTUDIO — LAYERED ART AND MOTION PLAN
+Status: implemented locally on feat/layered-casual-studio. Not deployed.
+Reference: latest studio-first concept (orange star, lavender cube, cream canvas).
+
+1. PRESERVE THE EXISTING SITE
+Keep all routes and the shared navigation/footer:
+/ — hero → #games → #studio → How we play → contact band.
+/about/ — page introduction → studio story → quotation.
+/games/prochain-jeu/ — introduction → project art/info → store control → FAQ.
+/contact/ — introduction → email/copy control → privacy link.
+/privacy/, /terms/, /legal/ — existing legal content, draft status and structure.
+/404.html — existing recovery link and page purpose.
+Keep /#games, /#studio, #top and #main anchors. Preserve app-ads.txt,
+robots.txt, sitemap, canonical URLs and the manual GitHub Actions deployment.
+The new mockup is art direction, not a replacement sitemap: retain How we play,
+all footer links, the animation pause control and existing interactions.
+
+Magikstudio owns the studio visual identity. Sand Mandala is one product only.
+Use its name/content within the existing game slot and game page; retain the
+existing slug. Current config still uses a placeholder name. Updating that copy
+must use confirmed facts; do not invent release status, screenshots or store URL.
+Do not introduce an extra fictional game. No sand or mandalas in studio artwork.
+English visible copy. Do not rewrite legal content during this visual refresh.
+
+2. ASSET GENERATION SEQUENCE
+A. Approve one studio character/style reference using the latest concept.
+B. Generate separate transparent cutouts using that reference, one asset per
+   generation. Keep lighting from upper left, material, palette and camera angle
+   consistent. Inspect each output before using it as a reference for the next.
+C. Assemble a static layered hero and verify desktop/mobile crops before motion.
+D. Generate secondary poses only if the layout needs them; reuse existing assets
+   across pages first. Do not generate complete page screenshots as site assets.
+E. Export optimized delivery assets, retain original masters and record prompts.
+
+Proposed files in public/assets/magikstudio/layers/ (not generated yet):
+- studio-portal.png: lavender arch, transparent opening, no scenery baked inside;
+  1400px master, fixed camera, whole silhouette and comfortable edge padding.
+- studio-portal-world.webp: soft abstract colorful landscape visible behind arch;
+  1200px master. No Sand Mandala motifs, characters, text or logos.
+- studio-star.png: complete orange smiling star character, transparent background;
+  1200px master, no floor/contact shadow, no other objects.
+- studio-cube.png: complete lavender cube character, transparent background;
+  1000px master, same camera/light as star, no floor/contact shadow.
+- studio-orb.png: glossy blue toy sphere, transparent background; 512px master.
+- studio-spark.png: small yellow rounded star, transparent background; 512px master.
+- studio-pair.png: optional companion composition for /about/, only after hero
+  approval; reuse separate star/cube layers if this asset is unnecessary.
+- sand-mandala-card.webp: isolated product artwork for game section/page only;
+  use real approved game assets first. Generated concept art must be identified
+  as illustrative, never represented as a screenshot of gameplay.
+
+Use imagegen for raster generation. Transparent assets must have genuine alpha,
+not a white/checkerboard background. Each cutout contains exactly one intended
+subject and no baked lettering, button, layout, floor or cast shadow.
+Keep a shared style reference and record prompt, reference, dimensions, anchor,
+transparent padding, intended z-order and asset version in a layer manifest.
+Independent generation may vary perspective; correct mismatches before motion.
+Use lossless PNG masters and WebP delivery variants with alpha where required.
+Save variants as siblings; do not overwrite original references.
+
+3. COMPOSITION / Z-ORDER
+Layer 0: cream page background, CSS (no generated image).
+Layer 1: floor glow and shadows, CSS gradients with opacity/scale animation.
+Layer 2: portal landscape clipped to opening, static image.
+Layer 3: portal frame, transparent image, mostly static.
+Layer 4: back orb/spark, transparent images, slow independent drift.
+Layer 5: star and cube, separate transparent images and separate wrappers.
+Layer 6: foreground orb/spark, restrained movement, never obscure copy/controls.
+Layer 7: HTML text, links and buttons; no rasterized text or navigation.
+Use SVG/CSS for simple dots, curves, motion accents and rings.
+Separate positioning, entrance and idle-motion wrappers to avoid transform
+conflicts. Reserve scene aspect ratio and image dimensions to prevent layout shift.
+Art container clips only intentional overflow; never clip faces or focus rings.
+
+4. MOTION CHOREOGRAPHY (TARGET VALUES TO TUNE IN PREVIEW)
+Hero entrance: text fade + 12px rise, 450ms ease-out, one time; artwork 650ms,
+80ms stagger. All content remains visible if JavaScript fails.
+Star idle: vertical float ±10px and rotation ±3 degrees, 4.8s ease-in-out loop.
+Cube idle: float ±6px and rotation ±2 degrees, 6.2s loop with phase offset.
+Orbs/sparks: float ±8–14px, 7–10s loops, maximum 3 moving accents on desktop.
+Ground shadows: scale 0.96–1.04 and slight opacity change synchronized with float.
+Portal: static; no infinite zoom, strobing, or continuously animated large blur.
+Desktop pointer response: at most 6px depth movement, fine pointer only;
+requestAnimationFrame updates, disable when scene offscreen or motion is paused.
+Existing tap-for-magik button: brief star wobble + bounded decorative sparkle
+burst, 500–700ms, no sound, preserve accessible status feedback. Prevent stacking.
+Game card: 3px lift and artwork scale 1.025, 220ms; keyboard focus gets equivalent
+clear emphasis, no tilt or essential hover-only information on touch devices.
+Sections: one-time 14px rise/fade, 500ms, stagger at most 70ms for values articles;
+never hide content behind animation prerequisites or use scroll-jacking.
+Buttons: 2px lift on hover and subtle press scale, 140–180ms; stable hit area.
+About: reuse mascots with quieter float; quotation decorative accent only.
+Contact: small decorative star response on interaction; preserve copy feedback.
+Game page: product-specific artwork; no endlessly spinning mandala or simulated
+unconfirmed gameplay. Preserve FAQ behavior and store-link validation.
+Legal pages: static reading experience, shared controls only; no decorative loops.
+404: single quiet decorative studio asset if needed, clear home link.
+
+5. RESPONSIVE / ACCESSIBILITY / PERFORMANCE
+Mobile: stack copy and scene inside the existing hero section; keep primary CTA
+high in the page. Retain star/cube/portal, remove optional orbs and pointer depth.
+Limit moving layers to 3, halve travel distance, maintain comfortable tap targets.
+Pause offscreen loops and pause on document visibility loss.
+Existing Pause animations control must stop loops, entrances, pointer effects,
+sparkle bursts and smooth scrolling; pausing leaves a readable stable composition.
+Respect prefers-reduced-motion initially and when it changes: static artwork,
+no pointer response, no reveals requiring motion, immediate content visibility.
+Give meaningful illustrations descriptive alt text; decorative repetitions use
+empty alt, decorative SVG uses aria-hidden. No meaning conveyed only by motion.
+Animate transform/opacity, avoid per-frame layout and large filter changes.
+No WebGL/animation framework required for this scope. Use current CSS + small JS.
+Provisional transfer targets: all above-fold art <=600KB mobile / <=900KB desktop;
+below-fold art lazy loaded. Measure actual outputs before accepting these budgets.
+Do not preload every layer; prioritize the main visible art and avoid duplicate
+mobile/desktop downloads. Keep fonts local and avoid third-party asset requests.
+
+6. IMPLEMENTATION AND REVIEW GATES
+1. Generate/cross-check isolated assets and assemble a static composition sheet.
+2. Review hero at 390px and 1440px; verify studio/product separation and cropping.
+3. Integrate within existing templates (site.mjs), CSS and app.js; keep routes,
+   semantic hierarchy and section order. Maintain existing functional controls.
+4. Add motion incrementally; test pause/reduced-motion before secondary effects.
+5. Review 360/390/768/1440px, touch, keyboard, focus, contrast, no-JS and no overflow.
+6. Check every existing page/link, copy email, mobile menu, FAQ, game/store state,
+   legal text/draft markers, app-ads.txt exact line and text/plain response.
+7. Run npm run check, inspect mobile/desktop renders and measure loading/layout
+   stability. Document any exceeded performance budget before publishing.
+8. Commit explicit paths on a feature/maintenance branch, preserve unrelated work.
+   Publish only when requested, using the existing GitHub Actions workflow.
+
+Implementation notes: three generated transparent masters (star, cube, portal),
+optimized WebP layers, native CSS portal world/orbs/spark/shadows, and existing
+Sand Mandala logo. No separate raster background or redundant character-pair
+asset was needed. See layer-manifest.json for exact prompts and file mapping.
+Animation choices remain in memory, matching the existing website policy.
+See validation.txt for completed checks. Production has not been changed.

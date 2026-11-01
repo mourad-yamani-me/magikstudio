@@ -12,7 +12,8 @@
     "verify": "node scripts/verify-magikstudio.mjs",
     "serve": "node scripts/serve.mjs",
     "dev": "npm run build && npm run serve",
-    "check": "npm run build && npm run verify"
+    "check": "npm run build && npm run verify && npm test",
+    "test": "node --test tests/*.test.mjs"
   },
   "devDependencies": {
     "wrangler": "^4.127.1"

@@ -2,18 +2,65 @@
   const preference = matchMedia('(prefers-reduced-motion: reduce)');
   const root = document.documentElement;
   const toggle = document.querySelector('.motion-toggle');
-  let paused = preference.matches;
+  let userPaused = false;
+  let paused = preference.matches || userPaused;
   const syncMotion = () => {
     root.classList.toggle('motion-paused', paused);
     toggle.setAttribute('aria-pressed', String(paused));
     toggle.textContent = paused ? 'Animations paused' : 'Pause animations';
     toggle.disabled = preference.matches;
     toggle.title = preference.matches ? 'Your device preference reduces motion.' : 'Toggle playful animations';
+    if (paused) {
+      document.querySelectorAll('[data-scene]').forEach(scene => scene.classList.remove('look-left', 'look-right', 'look-up', 'look-down'));
+      document.querySelectorAll('.magic-spark').forEach(spark => spark.remove());
+      document.querySelectorAll('.is-popping').forEach(element => element.classList.remove('is-popping'));
+    }
   };
   toggle.hidden = false;
   syncMotion();
-  toggle.addEventListener('click', () => { paused = !paused; syncMotion(); });
-  preference.addEventListener('change', () => { paused = preference.matches; syncMotion(); });
+  toggle.addEventListener('click', () => {
+    userPaused = !userPaused;
+    paused = preference.matches || userPaused;
+    syncMotion();
+  });
+  preference.addEventListener('change', () => { paused = preference.matches || userPaused; syncMotion(); });
+  const syncVisibility = () => root.classList.toggle('page-hidden', document.hidden);
+  document.addEventListener('visibilitychange', syncVisibility);
+  syncVisibility();
+  const scenes = document.querySelectorAll('[data-scene]');
+  if ('IntersectionObserver' in window) {
+    const visibility = new IntersectionObserver(entries => entries.forEach(entry => {
+      entry.target.classList.toggle('scene-resting', !entry.isIntersecting);
+    }));
+    scenes.forEach(scene => visibility.observe(scene));
+  }
+  const finePointer = matchMedia('(hover: hover) and (pointer: fine)');
+  scenes.forEach(scene => {
+    let frame = 0;
+    let point;
+    const reset = () => {
+      cancelAnimationFrame(frame); frame = 0;
+      scene.classList.remove('look-left', 'look-right', 'look-up', 'look-down');
+    };
+    scene.addEventListener('pointermove', event => {
+      if (paused || !finePointer.matches || scene.classList.contains('scene-resting')) return;
+      point = { x: event.clientX, y: event.clientY };
+      if (frame) return;
+      frame = requestAnimationFrame(() => {
+        frame = 0;
+        if (paused || document.hidden || !finePointer.matches) return reset();
+        const box = scene.getBoundingClientRect();
+        const x = (point.x - box.left) / box.width;
+        const y = (point.y - box.top) / box.height;
+        scene.classList.toggle('look-left', x < .4);
+        scene.classList.toggle('look-right', x > .6);
+        scene.classList.toggle('look-up', y < .4);
+        scene.classList.toggle('look-down', y > .6);
+      });
+    }, { passive: true });
+    scene.addEventListener('pointerleave', reset);
+    finePointer.addEventListener('change', reset);
+  });
   const nav = document.getElementById('nav');
   const updateNav = () => nav.classList.toggle('stuck', scrollY > 15);
   addEventListener('scroll', updateNav, { passive: true });
@@ -65,7 +112,7 @@
         magic.classList.remove('is-popping');
         magic.querySelectorAll('.magic-spark').forEach(spark => spark.remove());
         busy = false;
-      }, 950);
+      }, 700);
     });
   }
   const copy = document.querySelector('[data-copy-email]');

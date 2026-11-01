@@ -1,0 +1,28 @@
+LAYERED STUDIO — LOCAL VALIDATION
+Date: 2026-11-01
+Branch: feat/layered-casual-studio
+Preview: http://localhost:4321/
+
+PASS npm run check: eight generated pages, internal links and assets, English
+metadata, legal draft markers, App Store state, four motion behavior tests.
+PASS Node syntax and git diff whitespace checks.
+PASS homepage horizontal overflow checks at 360, 390, 768 and 1440px.
+PASS remaining seven routes at 360px: no document overflow or broken loaded images.
+PASS visual review: full desktop homepage, mobile hero and contact.
+PASS menu opens/closes; Escape closes it and returns focus to menu button.
+PASS star click produces accessible feedback and bounded animation.
+PASS pause: aria-pressed true, zero active scene animations, all sections visible.
+PASS FAQ opens and displays product-artwork explanation.
+PASS copy email displays success feedback.
+PASS browser console: no warning/error entries during inspection.
+PASS /app-ads.txt: HTTP 200, text/plain, required publisher line unchanged.
+PASS legal.mjs and app-ads.txt match pre-change versions.
+
+Reduced-motion preference changes and background visibility are covered by
+behavior tests; actual OS preference toggling was not performed in the browser.
+No Lighthouse score or real-device frame-rate claim is made.
+Above-fold delivery art is approximately 115 KiB total; original PNG masters
+are documentation only and are not copied into the deployed build.
+All text/buttons remain HTML; no new tracking, storage, external scripts or fonts.
+Existing unpublished-game status and missing App Store URL are preserved.
+No production deployment was run as part of this visual implementation.

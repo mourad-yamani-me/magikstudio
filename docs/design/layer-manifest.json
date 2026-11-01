@@ -1,0 +1,45 @@
+{
+  "reference": "studio-concept.png",
+  "style": "Warm cream, ink purple, orange star and lavender cube; soft upper-left lighting.",
+  "assets": [
+    {
+      "name": "star",
+      "tool": "built-in imagegen",
+      "prompt": "Use case: precise-object-edit. Use the attached website concept ONLY as visual reference for the smiling orange star mascot. Deliver a single isolated studio mascot asset: the same cheerful rounded five-point orange star, tiny black curved smiling eyes, rosy cheeks, open happy mouth, soft tactile toy material, subtle orange surface texture, soft studio lighting from upper left, slight three-quarter view, all five rounded points visible, full body centered with 8% padding. Nothing else: no cube, no portal, no text, no scene, no ground, no floor shadow, no particles. Real transparent alpha background. This cutout will float independently over a cream website. Keep the warm friendly premium casual-game design from the reference.",
+      "master": "docs/design/layer-masters/studio-star.png",
+      "delivery": "public/assets/magikstudio/layers/studio-star.webp",
+      "alpha": true,
+      "bytes": 47976
+    },
+    {
+      "name": "cube",
+      "tool": "built-in imagegen",
+      "prompt": "Use case: precise-object-edit. Extract/recreate only the lavender cube studio mascot from the attached website concept. Single isolated full rounded cube, slight three-quarter view with top and right face visible, lavender soft tactile toy material, tiny glossy black eyes, happy curved smile, small pink circular cheeks. Identical premium casual studio art direction, soft upper-left lighting. All edges in frame with 10% margin. Real transparent alpha background. No orange star, no text, no portal, no ground, no floor or cast shadow, no other objects. The mascot must remain a clean simple lavender rounded cube, not animal, no limbs.",
+      "master": "docs/design/layer-masters/studio-cube.png",
+      "delivery": "public/assets/magikstudio/layers/studio-cube.webp",
+      "alpha": true,
+      "bytes": 23572
+    },
+    {
+      "name": "portal",
+      "tool": "built-in imagegen",
+      "prompt": "Use case: precise-object-edit. Reference image is website art direction only. Create an isolated lavender 3D toy arch portal asset matching the arch at upper right of reference. Single complete thick upright rounded inverted-U arch with flat feet, subtle visible right side depth, softly rounded edges, lavender rubber/clay texture, upper left soft studio light, near frontal three-quarter perspective. Entire arch visible, 8 percent padding. Opening inside arch must be truly transparent, as must surrounding background. No scenery inside, no steps, no floor, no ground shadow, no characters, no spheres, no writing, no other objects. Premium cheerful casual-game studio world. Real transparent alpha cutout for compositing as an independent website layer.",
+      "master": "docs/design/layer-masters/studio-portal.png",
+      "delivery": "public/assets/magikstudio/layers/studio-portal.webp",
+      "alpha": true,
+      "bytes": 45782
+    }
+  ],
+  "otherLayers": {
+    "portalWorld": "CSS gradient and geometric hills clipped behind the arch",
+    "orbs": "CSS radial gradients",
+    "spark": "Decorative CSS text shape",
+    "shadows": "CSS radial gradients",
+    "gameLogo": {
+      "source": "asmr-logo-craft-block/resources/splash/sand-logo.png",
+      "delivery": "public/assets/magikstudio/layers/sand-mandala-logo.webp",
+      "role": "Existing game artwork, not gameplay screenshot"
+    }
+  },
+  "aboveFoldImageBytes": 117330
+}

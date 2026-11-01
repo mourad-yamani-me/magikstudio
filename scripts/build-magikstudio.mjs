@@ -22,7 +22,7 @@ for (const folder of ['fonts','magikstudio']) {
   fs.cpSync(path.join(root,'public/assets',folder),path.join(out,'assets',folder),{recursive:true});
 }
 const fonts = fs.readFileSync(path.join(root,'public/assets/fonts/fonts.css'),'utf8').replaceAll('font-display:optional','font-display:swap');
-write('assets/magikstudio/site.css', fonts + '\n' + fs.readFileSync(path.join(root,'src/magikstudio/styles.css'),'utf8') + '\n' + fs.readFileSync(path.join(root,'src/magikstudio/casual.css'),'utf8'));
+write('assets/magikstudio/site.css', fonts + '\n' + fs.readFileSync(path.join(root,'src/magikstudio/styles.css'),'utf8') + '\n' + fs.readFileSync(path.join(root,'src/magikstudio/casual.css'),'utf8') + '\n' + fs.readFileSync(path.join(root,'src/magikstudio/studio.css'),'utf8'));
 write('assets/magikstudio/app.js', fs.readFileSync(path.join(root,'src/magikstudio/app.js')));
 write('index.html',homePage());
 write('about/index.html',aboutPage());
