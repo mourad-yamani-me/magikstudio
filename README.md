@@ -32,6 +32,7 @@ and page-visibility behavior tests.
 - `src/magikstudio/styles.css`: shared layouts.
 - `src/magikstudio/casual.css`: casual theme and playful animations.
 - `src/magikstudio/studio.css`: layered studio scenes, responsive art direction and motion.
+- `src/magikstudio/games.css`: game cards, shelves and game page artwork.
 - `src/magikstudio/app.js`: navigation, motion controls, stars, and email copying.
 - `src/magikstudio/legal.mjs`: privacy policy, terms, and legal notice.
 - `public/assets/`: local fonts and studio illustrations.
@@ -41,10 +42,14 @@ and page-visibility behavior tests.
 
 ## Games and legal information
 
-Sand Mandala occupies the existing `/games/prochain-jeu/` route. Its artwork
-is separate from the studio mascots and is not a gameplay screenshot. Add a
-verified HTTPS `apps.apple.com` URL in `config.mjs` to enable the store link.
-The existing development status is retained until release details are confirmed.
+Every game lives in `games` in `src/magikstudio/config.mjs`; the home page splits
+them into "Out now" and "Coming soon" and each one gets `/games/<slug>/`.
+A released game (`released: true`) must carry its verified HTTPS `apps.apple.com`
+URL; an upcoming one must have `appStoreUrl: null` (the build fails otherwise).
+To launch a game, set `released: true`, add its URL and its `releaseDate`.
+Icons are 320 px WebP files in `public/assets/magikstudio/games/`. Each game's
+`accent` color becomes an `.accent-<slug>` class at build time (the CSP forbids
+inline styles). The old `/games/prochain-jeu/` route redirects to Sand Mandala.
 
 Privacy, terms, and legal notice remain working drafts marked `noindex`.
 Complete the legal entity, address, jurisdiction, hosting, retention periods,
