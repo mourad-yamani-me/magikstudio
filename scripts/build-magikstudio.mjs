@@ -13,6 +13,10 @@ for (const game of games) {
   if (game.released !== validStore(game)) throw new Error(`${game.name}: released games need an App Store URL, upcoming games must not have one`);
   if (!/^#[0-9a-f]{6}$/i.test(game.accent)) throw new Error(`${game.name}: invalid accent color`);
   if (!fs.existsSync(path.join(root, 'public/assets/magikstudio/games', game.icon))) throw new Error(`${game.name}: missing icon`);
+  (game.screenshots || []).forEach((alt, i) => {
+    if (!alt?.trim()) throw new Error(`${game.name}: screenshot ${i + 1} needs alt text`);
+    if (!fs.existsSync(path.join(root, 'public/assets/magikstudio/screens', game.slug, `${String(i + 1).padStart(2, '0')}.webp`))) throw new Error(`${game.name}: missing screenshot ${i + 1}`);
+  });
 }
 fs.rmSync(out, { recursive: true, force: true });
 fs.mkdirSync(out, { recursive: true });

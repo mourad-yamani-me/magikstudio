@@ -9,6 +9,8 @@ export const studio = {
 // App Store lookup by bundle id). Upcoming games keep appStoreUrl: null until
 // they are live: never invent a store URL.
 // `icon` lives in public/assets/magikstudio/games/ (320 px WebP).
+// `screenshots` are the App Store listing screens, in store order, one alt text
+// each: files are public/assets/magikstudio/screens/<slug>/01.webp, 02.webp… (460x1000).
 export const games = [
   {
     slug: 'sand-mandala',
@@ -22,6 +24,18 @@ export const games = [
     appStoreUrl: 'https://apps.apple.com/us/app/sand-mandala-color-sort/id6824298596',
     icon: 'sand-mandala.webp',
     accent: '#ffd8e4',
+    screenshots: [
+      'Daily rewards calendar with coins to collect for each day of the week',
+      'A level in progress: a colorful flower mandala above rows of sand buckets to sort',
+      'The shop with four power-ups: Shuffle, Remove, Multicolor and Helicopter',
+      'Pattern picker with Easy, Medium, Hard and Expert tabs and mandala designs',
+      'A calm level with a bright flower mandala waiting to be filled with sand',
+      'Zooming into a detailed phoenix pattern at 150 percent',
+      'Expert mode patterns: phoenix, pelican and penguin designs',
+      'Pattern gallery showing a peacock, a butterfly and more of the 200 patterns',
+      'Sand pouring into a phoenix mandala as the right buckets are chosen',
+      'A phoenix mandala coming to life in colored sand',
+    ],
   },
   {
     slug: 'train-escape',
@@ -35,6 +49,15 @@ export const games = [
     appStoreUrl: 'https://apps.apple.com/us/app/train-escape-arrow-puzzle/id6839296234',
     icon: 'train-escape.webp',
     accent: '#d6ecff',
+    screenshots: [
+      'Title screen: a steam train crossing a desert rail yard with a Play button',
+      'An easy level: colorful trains on tracks, each with an arrow showing its way out',
+      'A huge Nightmare level packed with tangled trains on a beach',
+      'Beach world title screen with a train beside a tropical hut',
+      'A snowy level with dozens of trains to clear',
+      'Hint pop-up offering to reveal a free train for coins or a short video',
+      'Level complete screen with three gold stars and bonus coins',
+    ],
   },
   {
     slug: 'sparkle-trip',
@@ -48,6 +71,14 @@ export const games = [
     appStoreUrl: 'https://apps.apple.com/us/app/sparkle-trip-cleaning-asmr/id6835095531',
     icon: 'sparkle-trip.webp',
     accent: '#ddf3d8',
+    screenshots: [
+      'Before and after of a Moroccan kasbah, half dirty and half sparkling clean',
+      'A riad living room going from dusty to spotless',
+      'A pressure washer covering a carved Moroccan window in foam and bubbles',
+      'Four houses to clean around the world, from a riad to a mountain chalet',
+      'A Japanese ryokan room shown before and after cleaning',
+      'A snowy mountain chalet half cleaned, with no timer',
+    ],
   },
   {
     slug: 'zarbia',
