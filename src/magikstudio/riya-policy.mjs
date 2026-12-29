@@ -24,10 +24,18 @@ const links = locales.map(lang =>
   `<link rel="alternate" hreflang="${lang}" href="${studio.url}${riyaRoutes[lang]}">`).join('\n');
 const ids = ['album', 'share', 'analytics', 'ads', 'contact'];
 
+// Ordinary builds stay in draft, even if a developer has a production variable set.
+export function publishedRiyaPolicy(lang, address) {
+  if (!doc.publisher.trim() || !address?.trim()) {
+    throw new Error('Missing Maison Riya publisher details. Deployment stopped.');
+  }
+  return riyaPolicy(lang, { ...doc, address: address.trim() });
+}
+
 // Keep the four documents static so even a restricted in-app browser can display them.
 export function riyaPolicy(lang = 'en', policy = doc) {
   const page = policy.locales[lang];
-  const ready = Boolean(policy.publisher.trim() && policy.address.trim());
+  const ready = Boolean(policy.publisher.trim() && policy.address?.trim());
   const title = `Maison Riya · ${esc(page.title)}`;
   const publisher = ready
     ? `<p><strong>${esc(page.publisher)}</strong><br><bdi>${esc(policy.publisher)}</bdi><br><bdi>${esc(policy.address)}</bdi></p>`

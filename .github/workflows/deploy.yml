@@ -25,6 +25,10 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run check
+      - name: Finalize the four Maison Riya privacy notices
+        env:
+          RIYA_PUBLISHER_ADDRESS: ${{ secrets.RIYA_PUBLISHER_ADDRESS }}
+        run: node scripts/finalize-riya-notices.mjs
       - name: Deploy to Cloudflare
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}

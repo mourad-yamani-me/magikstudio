@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { riyaPolicy, riyaRoutes } from '../src/magikstudio/riya-policy.mjs';
+import { publishedRiyaPolicy, riyaPolicy, riyaRoutes } from '../src/magikstudio/riya-policy.mjs';
 import { studio } from '../src/magikstudio/config.mjs';
 
 const doc = JSON.parse(readFileSync(new URL('../src/magikstudio/riya-policy.json', import.meta.url), 'utf8'));
@@ -55,5 +55,21 @@ test('All locales retain draft status until the studio confirms both publisher f
     assert.match(final, /Sample &amp; Co/);
     assert.match(final, /Example &lt;street&gt;/);
     assert.doesNotMatch(final, /noindex|riya-draft/);
+  }
+});
+
+test('Only production renders the confirmed publisher, and an absent address stops publication', () => {
+  for (const lang of Object.keys(riyaRoutes)) {
+    const draft = riyaPolicy(lang);
+    assert.ok(draft.includes(doc.locales[lang].draft));
+    assert.ok(!draft.includes(doc.publisher));
+    for (const address of [undefined, '', '  ']) {
+      assert.throws(() => publishedRiyaPolicy(lang, address), /Missing Maison Riya publisher/);
+    }
+    const published = publishedRiyaPolicy(lang, '  Example <address>  ');
+    assert.ok(published.includes('<bdi>Mourad Yamani</bdi><br><bdi>Example &lt;address&gt;</bdi>'));
+    assert.ok(published.includes('mailto:hello@magikstudio.me'));
+    assert.ok(!published.includes(doc.locales[lang].draft));
+    assert.doesNotMatch(published, /noindex|riya-draft/);
   }
 });
