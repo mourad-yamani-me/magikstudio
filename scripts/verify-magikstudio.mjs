@@ -11,7 +11,8 @@ for(const file of pages){
   const html=fs.readFileSync(file,'utf8');
   const label=path.relative(dist,file);
   assert.equal((html.match(/<h1[ >]/g)||[]).length,1,`${label}: one h1 required`);
-  assert.match(html,/<html lang="en">/,`${label}: language`);
+  const lang = /^privacy\/maison-riya\/(ar|es|fr)\/index\.html$/.exec(label)?.[1] ?? 'en';
+  assert.ok(html.includes(`<html lang="${lang}"${lang === 'ar' ? ' dir="rtl"' : ''}>`), `${label}: language`);
   assert.match(html,/<title>[^<]+<\/title>/,`${label}: title`);
   assert.match(html,/<meta name="description" content="[^"]+">/,`${label}: description`);
   assert.ok(html.includes(`rel="canonical" href="${studio.url}/`),`${label}: canonical`);

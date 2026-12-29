@@ -1,0 +1,42 @@
+import { test } from 'node:test';
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import { riyaPolicy, riyaRoutes } from '../src/magikstudio/riya-policy.mjs';
+import { studio } from '../src/magikstudio/config.mjs';
+
+const doc = JSON.parse(readFileSync(new URL('../src/magikstudio/riya-policy.json', import.meta.url), 'utf8'));
+
+test('All Maison Riya languages are accessible without client-side scripts', () => {
+  assert.deepEqual(Object.keys(riyaRoutes).sort(), ['ar', 'en', 'es', 'fr']);
+  for (const [lang, route] of Object.entries(riyaRoutes)) {
+    const html = riyaPolicy(lang);
+    assert.ok(html.includes(`<html lang="${lang}"${lang === 'ar' ? ' dir="rtl"' : ''}>`));
+    assert.ok(html.includes(`rel="canonical" href="${studio.url}${route}"`));
+    assert.equal(html.match(/aria-current="page"/g)?.length, 1);
+    for (const [language, path] of Object.entries(riyaRoutes)) {
+      assert.ok(html.includes(`hreflang="${language}" href="${path}"`));
+    }
+    for (const id of ['album', 'share', 'analytics', 'ads', 'contact']) {
+      assert.ok(html.includes(`<section id="${id}">`));
+      assert.ok(html.includes(`href="#${id}"`));
+    }
+    for (const expected of [`mailto:${studio.email}`, 'Firebase Analytics', 'Crashlytics', 'Google AdMob', 'Unity Ads']) {
+      assert.ok(html.includes(expected), `${lang}: missing ${expected}`);
+    }
+    assert.doesNotMatch(html, /<script|<form|OpenAI|undefined/);
+  }
+});
+
+test('All locales retain draft status until the studio confirms both publisher fields', () => {
+  for (const lang of Object.keys(riyaRoutes)) {
+    for (const [publisher, address] of [['', ''], ['Example', ' '], ['', 'Sample address']]) {
+      const draft = riyaPolicy(lang, {...doc, publisher, address});
+      assert.match(draft, /name="robots" content="noindex"/);
+      assert.ok(draft.includes(doc.locales[lang].draft));
+    }
+    const final = riyaPolicy(lang, {...doc, publisher: 'Sample & Co', address: 'Example <street>'});
+    assert.match(final, /Sample &amp; Co/);
+    assert.match(final, /Example &lt;street&gt;/);
+    assert.doesNotMatch(final, /noindex|riya-draft/);
+  }
+});

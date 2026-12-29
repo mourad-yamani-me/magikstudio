@@ -1,0 +1,47 @@
+.riya-policy .shell { max-width: 1220px; }
+.riya-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  padding-block: 22px;
+  border-bottom: 1px solid var(--line);
+  gap: 14px;
+}
+.riya-languages { display: flex; flex-wrap: wrap; gap: 4px; }
+.riya-languages a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 8px 12px;
+  font-size: 15px;
+  font-weight: 700;
+  border-radius: 22px;
+}
+.riya-languages a:hover { background: #f0e9fb; }
+.riya-languages a[aria-current] { background: #543475; color: white; }
+.riya-policy a:focus-visible { outline: 3px solid #8846b7; outline-offset: 3px; }
+.riya-policy .eyebrow { font-size: 13px; color: #693e83; letter-spacing: .08em; }
+.riya-policy .doc > h1 { margin-block: 14px 12px; font-size: clamp(32px, 5vw, 58px); line-height: 1.1; }
+.riya-policy .doc-date { font-size: 14px; color: #565166; }
+.riya-intro { max-width: 62ch; font-size: clamp(17px, 2vw, 21px); line-height: 1.55; margin-block-start: 24px; }
+.riya-draft { margin-block-start: 18px; font-size: 15px; color: #663b08; }
+.riya-policy .doc-layout { gap: clamp(24px, 5vw, 64px); }
+.riya-policy .toc { top: 28px; display: block; }
+.riya-policy .toc ol { padding-inline-start: 21px; margin: 0; color: #664080; }
+.riya-policy .toc a { display: block; font-size: 15px; line-height: 1.5; padding-block: 11px; color: inherit; }
+.riya-policy .toc a:hover { text-decoration: underline; }
+.riya-policy .doc-content h2 { font-size: clamp(23px, 3vw, 30px); line-height: 1.2; }
+.riya-policy .doc-content p { font-size: 17px; line-height: 1.75; }
+.riya-policy .doc-content section { scroll-margin-block-start: 24px; }
+.riya-policy .doc-content a { color: #633b81; }
+.riya-top { display: inline-block; font-size: 16px; padding-block: 16px; }
+.riya-policy:lang(ar) .doc * { letter-spacing: normal; }
+.riya-policy:lang(ar) .doc-content p { font-size: 19px; line-height: 1.85; }
+@media (max-width: 760px) {
+  .riya-policy .doc-layout { grid-template-columns: minmax(0, 1fr); margin-top: 24px; }
+  .riya-policy .toc { position: static; padding-bottom: 16px; border-bottom: 1px solid var(--line); }
+  .riya-bar { padding-block: 16px; }
+  .riya-languages { width: 100%; justify-content: space-between; gap: 0; }
+  .riya-languages a { padding-inline: clamp(6px, 2vw, 12px); font-size: 14px; }
+}
