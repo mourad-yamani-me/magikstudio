@@ -1,0 +1,57 @@
+{
+  "updated": "29 December 2026",
+  "publisher": "",
+  "address": "",
+  "sections": [
+    {
+      "title": "Your looks on this device",
+      "text": [
+        "You can play without creating an account. Maison Riya stores your outfits, favorites, progress, settings and album locally in the game. The Studio creates four views of Riya on your device. You choose whether to save or share them. The game does not send portraits to analytics or advertising services.",
+        "You can remove a look from the album. Deleting the app erases its local data. System backups depend on your Apple settings."
+      ]
+    },
+    {
+      "title": "Optional AI portraits",
+      "text": [
+        "When available, you can keep Riya’s face, take a selfie or select one photo. The camera opens only at your request. The game does not browse your library. Use a photo of yourself or one you have permission to use from the person shown.",
+        "After the preview you can decline to send anything and keep the four local views. If you agree for this session, the Maison Riya server sends OpenAI the selected view or all four views of your outfit, plus your reference photo if you chose one. It also sends a pseudonymous safety identifier. In a series, the first portrait helps keep facial features and clothing consistent across views. Resemblance may vary.",
+        "The game does not save your original selfie to the album. The server processes the reference photo in memory. To allow recovery after interruptions, it stores each encrypted result for one hour and removes the content during periodic cleanup. The game asks OpenAI to disable storage of reusable edits. For safety, OpenAI may keep request data for up to 30 days by default, or longer for legal or safety exceptions. See developers.openai.com/api/docs/guides/your-data. Leaving after submission may not stop processing. Generated portraits are added to the album only at your request."
+      ]
+    },
+    {
+      "title": "AI Studio offers",
+      "text": [
+        "If offers are enabled, a random identifier stored in this device’s Keychain gives access to your Studio balance. The server keeps a pseudonymous identifier, your balance and the transaction history needed to credit purchases, prevent duplicates and handle generation failures. The balance is tied to this device and does not transfer automatically to another device.",
+        "If you start an introductory video, the game sends a verification code to Google AdMob. Google confirms the reward to the server. Apple processes payments for purchases. The game sends the Apple-signed transaction to the server to verify the product, its recipient and its use. The Studio does not receive your bank details. These checks do not send photos."
+      ]
+    },
+    {
+      "title": "Sharing an image",
+      "text": [
+        "Share opens the iPhone sharing menu with only the selected portrait. You decide where to send it and can cancel. When you save to Photos, iOS may ask permission to add the image. Your chosen apps apply their own privacy policies. Removing a portrait from the game album does not delete exported copies."
+      ]
+    },
+    {
+      "title": "Analytics and diagnostics",
+      "text": [
+        "Data sharing is off by default. If you agree, Magikstudio uses Google Firebase Analytics and Crashlytics to understand difficult steps and fix crashes. The game reports screens viewed, runway stages, rewards and whether a look was saved. Reports may include installation identifiers, technical device details, game version and errors encountered.",
+        "You can change your choice in Privacy and help. Withdrawal stops future optional reports and does not automatically erase data already received. Analytics retention depends on service settings. Google states that it keeps certain Crashlytics identifiers and crash reports for 90 days before starting deletion."
+      ]
+    },
+    {
+      "title": "Ads and tracking on iPhone",
+      "text": [
+        "The dressing room may display a banner. After several successful runway shows, you may see a full-screen ad when returning to the home screen. In the shop, on the results screen and in the album, you can choose to watch an ad for the stated bonus. These rewards are stored on your device. Rewarded videos are optional.",
+        "Google AdMob may use Unity Ads to deliver ads. Maison Riya requests non-personalized ads. To deliver and measure ads, detect fraud and operate the service, Google and Unity may process your IP address, approximate location derived from it, device or app identifiers, ad interactions and diagnostic information.",
+        "Access to the advertising identifier depends on your permission in iOS. You can refuse tracking and keep playing. A banner may still appear. Google’s ad choices depend on your region and are separate from game analytics. When available, you can change them in Privacy and help. You can also manage tracking in your iPhone privacy settings."
+      ]
+    },
+    {
+      "title": "Contact and rights",
+      "text": [
+        "For information or to request access, correction or deletion of your data, email Magikstudio at hello@magikstudio.me with the name of the game. Avoid attaching sensitive information. If you contact the studio, your address and message are used to handle your request. Depending on your country, you may also contact the appropriate data protection authority.",
+        "Google and Unity services may process data outside your country. For details on processing and retention, see policies.google.com/privacy, firebase.google.com/support/privacy and unity.com/legal/game-player-and-app-user-privacy-policy."
+      ]
+    }
+  ]
+}

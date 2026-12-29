@@ -3,6 +3,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { studio, games } from '../src/magikstudio/config.mjs';
 import { layout, homePage, aboutPage, contactPage, gamePage, validStore } from '../src/magikstudio/site.mjs';
+import { riyaPolicy } from '../src/magikstudio/riya-policy.mjs';
 import { legalPage } from '../src/magikstudio/legal.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
@@ -34,6 +35,7 @@ write('assets/magikstudio/app.js', fs.readFileSync(path.join(root,'src/magikstud
 write('index.html',homePage());
 write('about/index.html',aboutPage());
 write('contact/index.html',contactPage());
+write('privacy/maison-riya/index.html',riyaPolicy());
 for (const game of games) write(`games/${game.slug}/index.html`,gamePage(game));
 for (const key of ['privacy','terms','legal']) write(`${key}/index.html`,legalPage(key));
 write('404.html',layout({title:'This page is still a daydream',description:'Page not found. Head back to explore Magikstudio and its games.',route:'/404.html',noindex:true,body:'<section class="page-hero shell"><div class="eyebrow">ERROR 404</div><h1>Oops. This level<br><span class="purple">doesn’t exist.</span></h1><p class="page-lede">The path ends here. Let’s head back to the playground.</p><a class="btn btn-primary" href="/">Back to home</a></section>'}));
