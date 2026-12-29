@@ -27,6 +27,23 @@ test('All Maison Riya languages are accessible without client-side scripts', () 
   }
 });
 
+test('Each notice explains video unlocks and their optional analytics', () => {
+  const disclosures = {
+    en: ['eight items', 'two bags', 'your consent', 'outcome'],
+    fr: ['huit articles', 'deux sacs', 'acceptez', 'résultat'],
+    ar: ['ثماني قطع', 'حقيبتين', 'وافقت', 'نتيجة'],
+    es: ['ocho artículos', 'dos bolsos', 'aceptas', 'resultado'],
+  };
+  for (const lang of Object.keys(riyaRoutes)) {
+    const [items, bags, consent, result] = disclosures[lang];
+    const html = riyaPolicy(lang);
+    const ads = html.match(/<section id="ads">(.*?)<\/section>/s)[1];
+    const analytics = html.match(/<section id="analytics">(.*?)<\/section>/s)[1];
+    assert.ok(ads.includes(items) && ads.includes(bags) && ads.includes(lang === 'ar' ? 'الآيفون' : 'iPhone'), lang);
+    assert.ok(analytics.includes(consent) && analytics.includes(result) && analytics.includes('Firebase Analytics'), lang);
+  }
+});
+
 test('All locales retain draft status until the studio confirms both publisher fields', () => {
   for (const lang of Object.keys(riyaRoutes)) {
     for (const [publisher, address] of [['', ''], ['Example', ' '], ['', 'Sample address']]) {

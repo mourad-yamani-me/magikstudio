@@ -32,6 +32,7 @@
           "title": "Analytics and diagnostics",
           "text": [
             "Optional game analytics and crash reporting are off by default. If you agree, Magikstudio uses Google Firebase Analytics and Crashlytics to understand difficult steps and fix crashes. The game reports screens viewed, runway stages, rewards and whether a look was saved. Reports may include installation identifiers, technical device details, game version and errors encountered.",
+            "With your consent to game analytics, the game also reports where a rewarded video was offered and its outcome to Firebase Analytics.",
             "You can withdraw consent in Privacy and help. This change applies to optional game analytics and diagnostics. It does not automatically erase data already received. Retention depends on the service and, for Analytics, its settings. See Firebase’s retention policy at firebase.google.com/support/privacy."
           ]
         },
@@ -39,6 +40,7 @@
           "title": "Ads and tracking on iPhone",
           "text": [
             "The dressing room may display a banner. After several successful runway shows, you may see a full-screen ad when returning to the home screen. In the shop, on the results screen and in the album, you can choose to watch an ad for the stated bonus. These rewards are stored on your device. Rewarded videos are optional.",
+            "In the dressing room, you can unlock eight items by watching optional video ads. These include two Tahtiyas, two Fouqiyas, two pieces of jewelry and two bags. You choose whether to start a video for each item marked with the video icon. Once the ad player confirms the reward, the game saves the unlock on your iPhone.",
             "Google AdMob may use Unity Ads to deliver ads. Maison Riya requests non-personalized ads. To deliver and measure ads, detect fraud and keep the service running, these providers may process your IP address, approximate location inferred from it, device or app identifiers, game launches, ads viewed and clicks.",
             "They may also process device details such as model and language, performance information such as ad service startup time, and diagnostic data. If you report an ad to Unity, Unity may use the information you submit to investigate your report.",
             "Access to the advertising identifier depends on your permission in iOS. You can refuse tracking and keep playing. A banner may still appear. Google’s ad choices depend on your region and are separate from game analytics. When available, you can change them in Privacy and help. You can also manage tracking in your iPhone privacy settings."
@@ -82,6 +84,7 @@
           "title": "Statistiques et diagnostics",
           "text": [
             "Les statistiques facultatives du jeu et l’envoi de rapports de plantage sont désactivés par défaut. Si vous l’acceptez, Magikstudio utilise Google Firebase Analytics et Crashlytics pour comprendre les étapes difficiles et corriger les pannes. Le jeu indique notamment les écrans consultés, les étapes du défilé, les récompenses et le fait qu’une tenue a été enregistrée. Les rapports peuvent comprendre des identifiants d’installation, des informations techniques sur l’appareil, la version du jeu et les erreurs rencontrées.",
+            "Si vous acceptez les statistiques du jeu, celui-ci indique aussi à Firebase Analytics où la vidéo bonus a été proposée et le résultat de la lecture.",
             "Vous pouvez retirer votre accord dans « Confidentialité et aide ». Ce changement concerne les statistiques et les diagnostics facultatifs du jeu. Il ne supprime pas automatiquement les données déjà reçues. La durée de conservation dépend du service et, pour Analytics, de ses paramètres. Consultez les règles de conservation de Firebase sur firebase.google.com/support/privacy."
           ]
         },
@@ -89,6 +92,7 @@
           "title": "Publicités et suivi sur iPhone",
           "text": [
             "Le dressing peut présenter une bannière. Après plusieurs défilés réussis, une annonce plein écran peut apparaître au retour à l’accueil. Dans la boutique, sur l’écran des résultats et dans l’album, vous pouvez choisir de regarder une publicité pour recevoir le bonus indiqué. Ces récompenses sont enregistrées sur l’appareil. Les vidéos bonus sont facultatives.",
+            "Dans le dressing, huit articles se débloquent grâce à des vidéos publicitaires facultatives. Il s’agit de deux tahtiyas, deux fouqiyas, deux bijoux et deux sacs. Pour chaque article marqué du symbole vidéo, vous choisissez de lancer ou non la vidéo. Dès que le lecteur confirme la récompense, le jeu enregistre le déblocage sur votre iPhone.",
             "Google AdMob peut faire appel à Unity Ads pour diffuser des annonces. Maison Riya demande des annonces non personnalisées. Pour diffuser et mesurer ces annonces, détecter les fraudes et assurer le fonctionnement du service, ces prestataires peuvent traiter votre adresse IP, une localisation approximative déduite de celle-ci, des identifiants d’appareil ou d’application, les ouvertures du jeu, les annonces vues et les clics.",
             "Ils peuvent aussi traiter des informations sur votre appareil, comme son modèle et sa langue, des données de performance, comme le temps de démarrage du service publicitaire, et des données de diagnostic. Si vous signalez une annonce à Unity, Unity peut utiliser les informations que vous lui envoyez pour examiner votre signalement.",
             "L’accès à l’identifiant publicitaire dépend de votre accord dans iOS. Vous pouvez refuser le suivi et continuer à jouer. Une bannière peut encore apparaître. Les choix publicitaires proposés par Google dépendent de votre région et restent distincts des statistiques du jeu. Lorsque ces options sont disponibles, vous pouvez les modifier dans « Confidentialité et aide ». Le suivi se règle aussi dans les réglages de confidentialité de votre iPhone."
@@ -132,6 +136,7 @@
           "title": "الإحصاءات والتشخيص",
           "text": [
             "إحصاءات اللعبة الاختيارية وإرسال تقارير الأعطال معطّلان افتراضياً. بموافقتك تستخدم Magikstudio خدمتي Google Firebase Analytics وCrashlytics لفهم المراحل الصعبة وإصلاح الأعطال. ترسل اللعبة معلومات عن الشاشات التي تمت زيارتها ومراحل العرض والمكافآت وما إذا تم حفظ إطلالة. قد تتضمن التقارير معرّفات التثبيت ومعلومات تقنية عن الجهاز وإصدار اللعبة والأخطاء.",
+            "إذا وافقت على إحصاءات اللعبة، تُرسل اللعبة أيضاً إلى Firebase Analytics معلومات عن موضع عرض خيار مشاهدة فيديو المكافأة ونتيجة تشغيله.",
             "يمكنك سحب موافقتك في «الخصوصية والمساعدة». يسري هذا التغيير على الإحصاءات وبيانات التشخيص الاختيارية للعبة، ولا يحذف تلقائياً البيانات التي تم استلامها سابقاً. تختلف مدة الاحتفاظ بالبيانات بحسب الخدمة، وفي حالة Analytics تعتمد أيضاً على إعداداتها. يمكنك مراجعة سياسة الاحتفاظ بالبيانات لدى Firebase عبر firebase.google.com/support/privacy."
           ]
         },
@@ -139,6 +144,7 @@
           "title": "الإعلانات والتتبّع على الآيفون",
           "text": [
             "قد يظهر إعلان بانر في غرفة الملابس. بعد عدة عروض أزياء ناجحة، قد يظهر إعلان بملء الشاشة عند العودة إلى الصفحة الرئيسية. في المتجر وشاشة النتائج والألبوم يمكنك اختيار مشاهدة إعلان للحصول على المكافأة المبيّنة. تُحفظ هذه المكافآت على جهازك. مشاهدة فيديوهات المكافآت اختيارية.",
+            "يمكنك في غرفة الملابس فتح ثماني قطع بمشاهدة إعلانات فيديو اختيارية. تشمل هذه القطع تحتيّتين وفوقيّتين وقطعتين من الحلي وحقيبتين. لكل قطعة تحمل رمز الفيديو، يمكنك اختيار مشاهدة الإعلان أو رفضه. بعد أن يؤكّد مشغّل الإعلان استحقاق المكافأة، تُسجّل اللعبة القطعة ضمن مقتنياتك على جهاز الآيفون.",
             "قد تستعين Google AdMob بخدمة Unity Ads لعرض الإعلانات. تطلب ميزون ريا إعلانات غير مخصّصة. لعرض الإعلانات وقياس أدائها وكشف الاحتيال وضمان عمل الخدمة، قد تعالج هاتان الشركتان عنوان IP والموقع التقريبي المستنتج منه ومعرّفات الجهاز أو التطبيق ومعلومات عن مرات فتح اللعبة والإعلانات التي شاهدتها والنقرات عليها.",
             "قد تعالج الشركتان أيضاً معلومات عن جهازك مثل الطراز واللغة، وبيانات الأداء مثل الوقت اللازم لبدء تشغيل خدمة الإعلانات، وبيانات التشخيص. إذا أبلغت Unity عن إعلان، فقد تستخدم الشركة المعلومات التي ترسلها لدراسة بلاغك.",
             "يعتمد الوصول إلى معرّف الإعلان على إذنك في iOS. يمكنك رفض التتبّع ومواصلة اللعب. قد يستمر ظهور إعلان. تختلف خيارات Google الإعلانية حسب منطقتك وهي مستقلة عن إحصاءات اللعبة. عند توفّرها يمكنك تغييرها في «الخصوصية والمساعدة». ويمكنك أيضاً ضبط التتبّع في إعدادات الخصوصية على الآيفون."
@@ -182,6 +188,7 @@
           "title": "Estadísticas y diagnóstico",
           "text": [
             "Las estadísticas opcionales del juego y el envío de informes de fallos están desactivados por defecto. Si aceptas, Magikstudio utiliza Google Firebase Analytics y Crashlytics para identificar pasos difíciles y corregir fallos. El juego comunica las pantallas visitadas, las etapas del desfile, las recompensas y si se ha guardado un conjunto. Los informes pueden incluir identificadores de instalación, datos técnicos del dispositivo, la versión y los errores.",
+            "Si aceptas las estadísticas del juego, este también comunica a Firebase Analytics dónde se ofreció el vídeo con recompensa y el resultado de la reproducción.",
             "Puedes retirar tu consentimiento en Privacidad y ayuda. Este cambio afecta a las estadísticas y los diagnósticos opcionales del juego. No elimina automáticamente los datos ya recibidos. El plazo de conservación depende del servicio y, en el caso de Analytics, de su configuración. Consulta la política de conservación de Firebase en firebase.google.com/support/privacy."
           ]
         },
@@ -189,6 +196,7 @@
           "title": "Publicidad y rastreo en el iPhone",
           "text": [
             "El vestidor puede mostrar un anuncio de banner. Después de varios desfiles exitosos, puede aparecer un anuncio a pantalla completa al volver al inicio. En la tienda, en resultados y en el álbum puedes elegir ver un anuncio para recibir el premio indicado. Estos premios se guardan en el dispositivo. Los vídeos con recompensa son opcionales.",
+            "En el vestidor puedes desbloquear ocho artículos mediante vídeos publicitarios opcionales. Hay dos tahtiyas, dos fouqiyas, dos joyas y dos bolsos. Tú decides si quieres ver un vídeo para cada artículo marcado con el icono de vídeo. Cuando el reproductor confirma la recompensa, el juego guarda el desbloqueo en tu iPhone.",
             "Google AdMob puede recurrir a Unity Ads para mostrar anuncios. Maison Riya solicita anuncios no personalizados. Para mostrarlos, medir su rendimiento, detectar fraudes y prestar el servicio, estos proveedores pueden tratar tu dirección IP, la ubicación aproximada deducida de ella, identificadores del dispositivo o de la aplicación, las veces que abres el juego, los anuncios vistos y los clics.",
             "También pueden tratar datos del dispositivo, como el modelo y el idioma, datos de rendimiento, como el tiempo que tarda en iniciarse el servicio de anuncios, y datos de diagnóstico. Si denuncias un anuncio ante Unity, esta empresa puede utilizar la información que envíes para investigar la denuncia.",
             "El acceso al identificador publicitario depende de tu permiso en iOS. Puedes rechazar el rastreo y seguir jugando. Podría seguir apareciendo un anuncio. Las opciones publicitarias de Google dependen de tu región y son independientes de las estadísticas del juego. Si están disponibles, puedes cambiarlas en Privacidad y ayuda. También puedes gestionar el rastreo en los ajustes de privacidad del iPhone."
