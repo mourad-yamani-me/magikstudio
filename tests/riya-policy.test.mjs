@@ -29,16 +29,17 @@ test('All Maison Riya languages are accessible without client-side scripts', () 
 
 test('Each notice explains video unlocks and their optional analytics', () => {
   const disclosures = {
-    en: ['eight items', 'two bags', 'your consent', 'outcome'],
-    fr: ['huit articles', 'deux sacs', 'acceptez', 'résultat'],
-    ar: ['ثماني قطع', 'حقيبتين', 'وافقت', 'نتيجة'],
-    es: ['ocho artículos', 'dos bolsos', 'aceptas', 'resultado'],
+    en: ['thirteen items', 'three collections', 'five rewarded videos', 'two bags', 'your consent', 'outcome'],
+    fr: ['treize articles', 'trois collections', 'cinq vidéos récompensées', 'deux sacs', 'acceptez', 'résultat'],
+    ar: ['ثلاث عشرة قطعة', 'ثلاث مجموعات', 'خمسة فيديوهات', 'حقيبتين', 'وافقت', 'نتيجة'],
+    es: ['trece artículos', 'tres colecciones', 'cinco vídeos con recompensa', 'dos bolsos', 'aceptas', 'resultado'],
   };
   for (const lang of Object.keys(riyaRoutes)) {
-    const [items, bags, consent, result] = disclosures[lang];
+    const [items, collections, limit, bags, consent, result] = disclosures[lang];
     const html = riyaPolicy(lang);
     const ads = html.match(/<section id="ads">(.*?)<\/section>/s)[1];
     const analytics = html.match(/<section id="analytics">(.*?)<\/section>/s)[1];
+    assert.ok(ads.includes(collections) && ads.includes(limit) && ads.includes('100'), lang);
     assert.ok(ads.includes(items) && ads.includes(bags) && ads.includes(lang === 'ar' ? 'الآيفون' : 'iPhone'), lang);
     assert.ok(analytics.includes(consent) && analytics.includes(result) && analytics.includes('Firebase Analytics'), lang);
   }
