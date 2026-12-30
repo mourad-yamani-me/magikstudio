@@ -1,6 +1,6 @@
 {
   "publisher": "Mourad Yamani",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "locales": {
     "en": {
       "name": "English",
@@ -39,7 +39,7 @@
           "title": "Ads and tracking on iPhone",
           "text": [
             "The dressing room may display a banner. After several successful runway shows, you may see a full-screen ad when returning to the home screen. In the shop, on the results screen and in the album, you can choose to watch an ad for the stated bonus. These rewards are stored on your device. Rewarded videos are optional.",
-            "In the dressing room, you can unlock eight items by watching optional video ads. These include two Tahtiyas, two Fouqiyas, two pieces of jewelry and two bags. You choose whether to start a video for each item marked with the video icon. Once the ad player confirms the reward, the game saves the unlock on your iPhone.",
+            "In the dressing room, you can unlock thirteen items by watching optional video ads. These include two Tahtiyas, two Fouqiyas, two pieces of jewelry, two bags, two hairstyles and three pairs of heels. The shop also offers three collections, each unlocked by one video. The daily limit of five rewarded videos applies only to the 100-coin offer. You choose whether to start a video for each item marked with the video icon. Once the ad player confirms the reward, the game saves the unlock on your iPhone.",
             "Google AdMob may use Unity Ads to deliver ads. Maison Riya requests non-personalized ads. To deliver and measure ads, detect fraud and keep the service running, these providers may process your IP address, approximate location inferred from it, device or app identifiers, game launches, ads viewed and clicks.",
             "They may also process device details such as model and language, performance information such as ad service startup time, and diagnostic data. If you report an ad to Unity, Unity may use the information you submit to investigate your report.",
             "Unity Ads states that it processes purchase history or purchasing patterns for analytics and third-party advertising, although Maison Riya offers no in-app purchases.",
@@ -92,7 +92,7 @@
           "title": "Publicités et suivi sur iPhone",
           "text": [
             "Le dressing peut présenter une bannière. Après plusieurs défilés réussis, une annonce plein écran peut apparaître au retour à l’accueil. Dans la boutique, sur l’écran des résultats et dans l’album, vous pouvez choisir de regarder une publicité pour recevoir le bonus indiqué. Ces récompenses sont enregistrées sur l’appareil. Les vidéos bonus sont facultatives.",
-            "Dans le dressing, huit articles se débloquent grâce à des vidéos publicitaires facultatives. Il s’agit de deux tahtiyas, deux fouqiyas, deux bijoux et deux sacs. Pour chaque article marqué du symbole vidéo, vous choisissez de lancer ou non la vidéo. Dès que le lecteur confirme la récompense, le jeu enregistre le déblocage sur votre iPhone.",
+            "Dans le dressing, treize articles se débloquent grâce à des vidéos publicitaires facultatives. Il s’agit de deux tahtiyas, deux fouqiyas, deux bijoux, deux sacs, deux coiffures et trois paires de talons. La boutique propose aussi trois collections, chacune déblocable avec une vidéo. La limite de cinq vidéos récompensées par jour s’applique uniquement à l’offre de 100 pièces. Pour chaque article marqué du symbole vidéo, vous choisissez de lancer ou non la vidéo. Dès que le lecteur confirme la récompense, le jeu enregistre le déblocage sur votre iPhone.",
             "Google AdMob peut faire appel à Unity Ads pour diffuser des annonces. Maison Riya demande des annonces non personnalisées. Pour diffuser et mesurer ces annonces, détecter les fraudes et assurer le fonctionnement du service, ces prestataires peuvent traiter votre adresse IP, une localisation approximative déduite de celle-ci, des identifiants d’appareil ou d’application, les ouvertures du jeu, les annonces vues et les clics.",
             "Ils peuvent aussi traiter des informations sur votre appareil, comme son modèle et sa langue, des données de performance, comme le temps de démarrage du service publicitaire, et des données de diagnostic. Si vous signalez une annonce à Unity, Unity peut utiliser les informations que vous lui envoyez pour examiner votre signalement.",
             "Unity Ads déclare traiter l’historique ou les tendances d’achat à des fins d’analyse et de publicité pour des tiers, même si Maison Riya ne propose aucun achat intégré.",
@@ -145,7 +145,7 @@
           "title": "الإعلانات والتتبّع على الآيفون",
           "text": [
             "قد يظهر إعلان بانر في غرفة الملابس. بعد عدة عروض أزياء ناجحة، قد يظهر إعلان بملء الشاشة عند العودة إلى الصفحة الرئيسية. في المتجر وشاشة النتائج والألبوم يمكنك اختيار مشاهدة إعلان للحصول على المكافأة المبيّنة. تُحفظ هذه المكافآت على جهازك. مشاهدة فيديوهات المكافآت اختيارية.",
-            "يمكنك في غرفة الملابس فتح ثماني قطع بمشاهدة إعلانات فيديو اختيارية. تشمل هذه القطع تحتيّتين وفوقيّتين وقطعتين من الحلي وحقيبتين. لكل قطعة تحمل رمز الفيديو، يمكنك اختيار مشاهدة الإعلان أو رفضه. بعد أن يؤكّد مشغّل الإعلان استحقاق المكافأة، تُسجّل اللعبة القطعة ضمن مقتنياتك على جهاز الآيفون.",
+            "يمكنك في غرفة الملابس فتح ثلاث عشرة قطعة بمشاهدة إعلانات فيديو اختيارية. تشمل هذه القطع تحتيّتين وفوقيّتين وقطعتين من الحلي وحقيبتين وتسريحتين وثلاثة أزواج من أحذية الكعب العالي. يضم المتجر أيضًا ثلاث مجموعات يمكنك فتح كل منها بمشاهدة فيديو واحد. ينطبق الحد اليومي البالغ خمسة فيديوهات بمكافأة على عرض 100 عملة فقط. لكل قطعة تحمل رمز الفيديو، يمكنك اختيار مشاهدة الإعلان أو رفضه. بعد أن يؤكّد مشغّل الإعلان استحقاق المكافأة، تُسجّل اللعبة القطعة ضمن مقتنياتك على جهاز الآيفون.",
             "قد تستعين Google AdMob بخدمة Unity Ads لعرض الإعلانات. تطلب ميزون ريا إعلانات غير مخصّصة. لعرض الإعلانات وقياس أدائها وكشف الاحتيال وضمان عمل الخدمة، قد تعالج هاتان الشركتان عنوان IP والموقع التقريبي المستنتج منه ومعرّفات الجهاز أو التطبيق ومعلومات عن مرات فتح اللعبة والإعلانات التي شاهدتها والنقرات عليها.",
             "قد تعالج الشركتان أيضاً معلومات عن جهازك مثل الطراز واللغة، وبيانات الأداء مثل الوقت اللازم لبدء تشغيل خدمة الإعلانات، وبيانات التشخيص. إذا أبلغت Unity عن إعلان، فقد تستخدم الشركة المعلومات التي ترسلها لدراسة بلاغك.",
             "تُصرّح خدمة Unity Ads بأنّها تعالج سجلّ المشتريات أو أنماط الشراء لأغراض التحليل والإعلان لصالح جهات خارجية، مع أنّ ميزون ريا لا تتيح أيّ عمليات شراء داخل اللعبة.",
@@ -198,7 +198,7 @@
           "title": "Publicidad y rastreo en el iPhone",
           "text": [
             "El vestidor puede mostrar un anuncio de banner. Después de varios desfiles exitosos, puede aparecer un anuncio a pantalla completa al volver al inicio. En la tienda, en resultados y en el álbum puedes elegir ver un anuncio para recibir el premio indicado. Estos premios se guardan en el dispositivo. Los vídeos con recompensa son opcionales.",
-            "En el vestidor puedes desbloquear ocho artículos mediante vídeos publicitarios opcionales. Hay dos tahtiyas, dos fouqiyas, dos joyas y dos bolsos. Tú decides si quieres ver un vídeo para cada artículo marcado con el icono de vídeo. Cuando el reproductor confirma la recompensa, el juego guarda el desbloqueo en tu iPhone.",
+            "En el vestidor puedes desbloquear trece artículos mediante vídeos publicitarios opcionales. Hay dos tahtiyas, dos fouqiyas, dos joyas, dos bolsos, dos peinados y tres pares de tacones. La tienda también ofrece tres colecciones. Puedes desbloquear cada una con un vídeo. El límite de cinco vídeos con recompensa al día solo se aplica a la oferta de 100 monedas. Tú decides si quieres ver un vídeo para cada artículo marcado con el icono de vídeo. Cuando el reproductor confirma la recompensa, el juego guarda el desbloqueo en tu iPhone.",
             "Google AdMob puede recurrir a Unity Ads para mostrar anuncios. Maison Riya solicita anuncios no personalizados. Para mostrarlos, medir su rendimiento, detectar fraudes y prestar el servicio, estos proveedores pueden tratar tu dirección IP, la ubicación aproximada deducida de ella, identificadores del dispositivo o de la aplicación, las veces que abres el juego, los anuncios vistos y los clics.",
             "También pueden tratar datos del dispositivo, como el modelo y el idioma, datos de rendimiento, como el tiempo que tarda en iniciarse el servicio de anuncios, y datos de diagnóstico. Si denuncias un anuncio ante Unity, esta empresa puede utilizar la información que envíes para investigar la denuncia.",
             "Unity Ads declara que trata el historial o las tendencias de compra con fines de análisis y publicidad de terceros, aunque Maison Riya no ofrece compras dentro de la aplicación.",
